@@ -1,0 +1,112 @@
+
+html{
+    background-color: #E0DFEE;
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 400;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.loginTitle{
+    margin: 50px 0;
+}
+h1 {
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 600;
+}
+
+
+.body {
+    margin: 0;
+    height: 698px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("../../assets/bodySunglass.png");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.18;
+    z-index: -1;
+}
+
+.bodyBox {
+    width: 560px;
+}
+.emailInputBox, .passwordInputBox {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.passwordInputBox{
+    margin-top: 20px;
+}
+.passwordInput, .emailInput{
+    font-size: 16px!important;
+}
+
+.googleButton, .emailInput, .passwordInput, .loginButton {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 14px;
+    font-weight: 400;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    border: 1px solid #ADA4A4;
+    border-radius: 10px;
+    background-color: #FFFEFE;
+    align-items: center;
+    justify-content: center;
+}
+
+.googleButton {
+    cursor: pointer;
+    padding: 5px;
+}
+.loginButton{
+    color: #FFFFFF;
+    cursor: pointer;
+    background-color: #0096FF;
+    margin-top: 40px;
+}
+
+.loginOptionBox {
+    color: #1976D2;
+    margin: 3px 10px;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* ---- EYE BUTTON ---- */
+
+.passwordInputBox .password-eye{
+    display: flex;
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    font-size: 1.3rem;
+    color: rgba(96, 96, 96, 1);
+    transition: background .2s;
+}
+.passwordInputBox .password-eye:hover{
+    background-color: #eeeeeeea;
+}

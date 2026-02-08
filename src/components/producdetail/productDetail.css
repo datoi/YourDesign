@@ -1,0 +1,205 @@
+.productDetail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.productImages {
+  flex: 1 1 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mainImage {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.productInfo {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.productInfo h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+.priceTag {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.priceTag img {
+  width: 24px;
+  height: 24px;
+}
+
+.priceTag h3 {
+  font-size: 1.5rem;
+  color: #2e7d32;
+  margin: 0;
+}
+
+.productInfo p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.quantitySelector {
+  margin-bottom: 1.5rem;
+}
+
+.quantitySelector label {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.quantityControls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.quantityControls button {
+  width: 35px;
+  height: 35px;
+  border: 2px solid #00a6ff;
+  background: white;
+  color: #00a6ff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.2s ease;
+}
+
+.quantityControls button:hover {
+  background: #00a6ff;
+  color: white;
+}
+
+.quantityControls span {
+  font-size: 1.1rem;
+  font-weight: 500;
+  min-width: 30px;
+  text-align: center;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.addToBag,
+.shopNow {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.addToBag {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: #00a6ff solid 2px;
+  background: transparent;
+}
+
+.shopNow {
+  background-color: #f0f0f0;
+  color: #000;
+  background: transparent;
+  border: #00a6ff solid 2px;
+}
+
+.addToBag:hover {
+  color: white;
+  background-color: #00a6ff;
+  transform: translateY(-2px);
+}
+
+.shopNow:hover {
+  background-color: #00a6ff;
+  transform: translateY(-2px);
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .productDetail {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .priceTag {
+    justify-content: center;
+  }
+
+  .quantitySelector {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .quantityControls {
+    justify-content: center;
+  }
+
+  .actionButtons {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .addToBag {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .productDetail {
+    padding: 1rem;
+  }
+
+  .productInfo h2 {
+    font-size: 1.5rem;
+  }
+
+  .priceTag h3 {
+    font-size: 1.2rem;
+  }
+
+  .quantityControls button {
+    width: 30px;
+    height: 30px;
+    font-size: 1rem;
+  }
+
+  .addToBag {
+    font-size: 0.9rem;
+    padding: 0.6rem 1rem;
+  }
+}
